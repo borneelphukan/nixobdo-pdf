@@ -24,3 +24,6 @@ image = "0.25.5"
 
 [build-dependencies]
 winres = "0.1.12"
+
+[patch.crates-io]
+docx-rs = { path = "vendor/docx-rs" }
