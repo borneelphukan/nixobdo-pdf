@@ -4,7 +4,7 @@ version = "0.1.42"
 edition = "2024"
 
 [dependencies]
-eframe = "0.37.0"
+eframe = "0.38.0"
 egui = "0.37.0"
 egui_extras = { version = "0.37.0", features = ["svg", "image"] }
 pdfium-render = { version = "0.8.37", features = ["image"] }
