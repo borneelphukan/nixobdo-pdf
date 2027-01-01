@@ -15,7 +15,7 @@ This directory is the **authoritative, current context** for anyone (human or AI
 | License | MIT |
 | Website | React 19 + TypeScript + Vite 8, GitHub Pages |
 
-> **Important:** the root `AGENTS.md` is older than the code. It still says edition 2021, version 0.1.28, eframe 0.34, and does not describe the AI/LLM features. Use this `context/` directory instead, and treat `AGENTS.md` as a historical summary.
+> **Important:** this `context/` pack is the single source of truth for agent context; start with the table below.
 
 ---
 

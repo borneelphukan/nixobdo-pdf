@@ -27,9 +27,7 @@ nixobdo-pdf/
 │       ├── strikethrough.svg
 │       ├── redact.svg
 │       ├── rotate_left.svg
-│       ├── rotate_right.svg
-│       ├── github.svg
-│       └── website.svg
+│       └── rotate_right.svg
 ├── .cargo/
 │   └── audit.toml                  # Triaged cargo-audit ignores with reasons
 ├── installer/
@@ -60,7 +58,6 @@ nixobdo-pdf/
 ├── Cargo.toml / Cargo.lock         # Rust manifest / locked dependency graph
 ├── build.rs                        # Windows icon resources + GIT_BRANCH env
 ├── rust-toolchain.toml             # pinned Rust 1.99.1 + clippy + rustfmt
-├── AGENTS.md                       # OLD agent notes; prefer context/
 ├── README.md                       # User-facing quick start
 ├── CHANGELOG.md                    # Release history
 └── LICENSE                         # MIT
