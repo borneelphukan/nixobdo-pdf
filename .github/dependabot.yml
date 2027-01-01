@@ -7,6 +7,15 @@ updates:
     schedule:
       interval: weekly
     groups:
+      # Keep the egui stack on one version: eframe and egui_extras require the
+      # matching egui 0.x release, so individual 0.37 -> 0.38 PRs cannot compile.
+      # Listed before cargo-minor-patch (first matching group wins). Omitting
+      # update-types groups breaking 0.x bumps alongside minor and patch ones.
+      egui-stack:
+        patterns:
+          - "eframe"
+          - "egui"
+          - "egui_extras"
       cargo-minor-patch:
         patterns:
           - "*"
@@ -23,3 +32,8 @@ updates:
       github-actions:
         patterns:
           - "*"
+    ignore:
+      # dtolnay/rust-toolchain tags are Rust toolchain versions (e.g. @1.99.1),
+      # not action release versions. Bump deliberately together with
+      # rust-toolchain.toml in a dedicated change.
+      - dependency-name: "dtolnay/rust-toolchain"
